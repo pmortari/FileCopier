@@ -1,2 +1,2 @@
 # FileCopier
-A simple console application that, based on a previously provided file list, copies files from one folder to another
+Very simple console application that uses a provided file list to copy files between folders. Truly old and used for a very specific purpose in the past, which means you shouldn't really use this nowadays.
