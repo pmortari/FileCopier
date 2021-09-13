@@ -113,9 +113,9 @@ namespace FileCopier
         private static bool VerifyWriteDate(string sourceFile, string destinationFile)
         {
             var fromSource = File.GetLastWriteTime(sourceFile);
-            var fromDestionation = File.GetLastWriteTime(destinationFile);
+            var fromDestination = File.GetLastWriteTime(destinationFile);
 
-            var value = fromSource > fromDestionation;
+            var value = fromSource > fromDestination;
 
             return value;
         }
